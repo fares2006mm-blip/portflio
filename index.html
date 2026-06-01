@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Fares Mohmoud</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <canvas id="bg-particles"></canvas>
+
+   
+    <header id="main-header">
+        <div class="container header-container">
+            <div class="logo">FARES<span>.</span></div>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-item active">Home</a></li>
+                    <li><a href="#about" class="nav-item">About</a></li>
+                    <li><a href="#experience" class="nav-item">Journey</a></li>
+                    <li><a href="#portfolio" class="nav-item">Work</a></li>
+                    <li><a href="#services" class="nav-item">Services</a></li>
+                    <li><a href="#contact" class="nav-item">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="theme-toggle" id="theme-btn"><i class="fas fa-moon"></i></div>
+                <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Slide (Slide 1) -->
+    <section id="home" class="hero-slide">
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="1200">
+                <span class="badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Available for Freelance</span>
+                <h1 id="fares">Fares Mohmoud. <br><span class="gradient-text" id="typed-text"></span></h1>
+                <p class="hero-lead">Fares Mahmoud, Senior Graphic Designer specializing in social media design, branding, visual identity, creative campaigns, visual storytelling, and brand communication.</p>
+                <div class="hero-cta-group">
+                    <a href="#portfolio" class="btn btn-premium">Explore Works <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="#contact" class="btn btn-outline">Let's Build Something</a>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left" data-aos-duration="1200">
+                <div class="interactive-card-wrapper">
+                    <div class="glass-card-back"></div>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to Explore</span>
+        </div>
+    </section>
+
+    
+    <section id="about" class="about-slide sec-padding">
+        <div class="container">
+            <div class="grid-2">
+                <div class="about-statement" data-aos="fade-up">
+                    <h5 class="section-subtitle">The Philosophy</h5>
+                    <h2 class="section-title">Design is not what it looks like, it's how it works.</h2>
+                    <p class="body-dark">I blend analytical thinking with pure artistic intuition. Every color chosen has a psychological trigger, every pixel has a structural purpose. I don't just design for screens; I design for human emotion.</p>
+                    
+                    <!-- عدادات الأرقام التفاعلية -->
+                    <div class="stats-container">
+                        <div class="stat-box">
+                            <h3 class="stat-number" data-target="300">0</h3>
+                            <p>Projects Delivered</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 class="stat-number" data-target="98">0</h3>
+                            <p>Happy Clients %</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 class="stat-number" data-target="2">0</h3>
+                            <p>Global Awards</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-architecture" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="block-title">Core Stack & Expertise</h3>
+                    <div class="skill-stack-item">
+                        <div class="skill-meta"><span>Brand Strategy & Direction</span><span class="pct">95%</span></div>
+                        <div class="skill-progress-bar"><div class="fill" style="width: 95%"></div></div>
+                    </div>
+                    <div class="skill-stack-item">
+                        <div class="skill-meta"><span>Adobe Photoshop & Illustrator</span><span class="pct">98%</span></div>
+                        <div class="skill-progress-bar"><div class="fill" style="width: 98%"></div></div>
+                    </div>
+                    <div class="skill-stack-item">
+                        <div class="skill-meta"><span>UI/UX & Interactive Prototyping</span><span class="pct">80%</span></div>
+                        <div class="skill-progress-bar"><div class="fill" style="width: 80%"></div></div>
+                    </div>
+                    <div class="skill-stack-item">
+                        <div class="skill-meta"><span>Print, Dielines & Packaging</span><span class="pct:">88%</span></div>
+                        <div class="skill-progress-bar"><div class="fill" style="width: 88%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="experience" class="timeline-slide sec-padding">
+        <div class="container">
+            <div class="section-header-center" data-aos="fade-up">
+                <h5 class="section-subtitle">My Journey</h5>
+                <h2 class="section-title">The Creative Roadmap</h2>
+            </div>
+            <div class="timeline-wrapper">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content-box">
+                        <span class="time-tag">2023 - Present</span>
+                        <h4>Social Media Design</h4>
+                        <h5>Social Media Design</h5>
+                        <p>Creating high-impact social media visuals, ad creatives, campaign concepts, and engaging content tailored for modern digital platforms.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item is-left" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content-box">
+                        <span class="time-tag">2025 - Present</span>
+                        <h4>Branding & Visual Identity</h4>
+                        <h5>Branding</h5>
+                        <p>Building memorable brand identities through logo design, brand guidelines, visual systems, and consistent brand communication.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content-box">
+                        <span class="time-tag">2024 - Present</span>
+                        <h4>Freelance Creative Designer</h4>
+                        <h5>Freelance</h5>
+                        <p>Partnering with clients worldwide to create impactful visual identities, marketing campaigns, and premium digital experiences tailored to their business goals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="portfolio" class="portfolio-slide sec-padding">
+        <div class="container">
+            <div class="portfolio-meta-header" data-aos="fade-up">
+                <div>
+                    <h5 class="section-subtitle">Selected Masterpieces</h5>
+                    <h2 class="section-title">Visual Showcase</h2>
+                </div>
+                <div class="filter-controls">
+                    <button class="f-btn active" data-filter="all">All Case Studies</button>
+                    <button class="f-btn" data-filter="brand">Social Media</button>
+                    <button class="f-btn" data-filter="digital">Retouch</button>
+                    <button class="f-btn" data-filter="packaging">branding</button>
+                </div>
+            </div>
+
+            <div class="portfolio-masonry">
+                <!-- Case 1 -->
+
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f1.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                 
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f3.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f4.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                 
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f5.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f6.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                 
+            
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f8.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                 
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f9.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f10.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="اضافه.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f11.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="1111111.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f16.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-cat="brand" data-aos="fade-up">
+                    <div class="card-media">
+                        <img src="f15.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>social media desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                 
+                
+
+
+
+
+
+
+
+
+
+
+
+                <!-- Case 2 -->
+                <div class="portfolio-card" data-cat="digital" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-media">
+                        <img src="بوستر 1.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>Retouch</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-cat="digital" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-media">
+                        <img src="كوره 1.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">Social Media</span>
+                            <h3>Retouch</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+               
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <!-- Case 3 -->
+                <div class="portfolio-card" data-cat="packaging" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-media">
+                        <img src="f19.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">branding</span>
+                            <h3>logo Desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-card" data-cat="packaging" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-media">
+                        <img src="f18.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">branding</span>
+                            <h3>logo Desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-cat="packaging" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-media">
+                        <img src="f20.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">branding</span>
+                            <h3>logo Desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-card" data-cat="packaging" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-media">
+                        <img src="f21.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">branding</span>
+                            <h3>logo Desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-card" data-cat="packaging" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-media">
+                        <img src="f22.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">branding</span>
+                            <h3>logo Desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-card" data-cat="packaging" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-media">
+                        <img src="f23.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">branding</span>
+                            <h3>logo Desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="portfolio-card" data-cat="packaging" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-media">
+                        <img src="f24.jpg" alt="Project">
+                        <div class="card-hover-action">
+                            <span class="category-tag">branding</span>
+                            <h3>logo Desing</h3>
+                            <p>The designs were created with love to express the idea and achieve successful goals.</p>
+                            <a href="#" class="circle-btn"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+                
+
+
+
+
+
+
+
+
+
+
+
+               
+                
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="services" class="services-slide sec-padding">
+        <div class="container">
+            <div class="section-header-center" data-aos="fade-up">
+                <h5 class="section-subtitle">What I Deliver</h5>
+                <h2 class="section-title">Premium Creative Ecosystems</h2>
+            </div>
+            <div class="services-bento-grid">
+                <div class="bento-card long" data-aos="fade-up">
+                    <div class="bento-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                    <h3>Brand Identity Systems</h3>
+                    <p>Strategic logo design, visual language development, typography systems, and complete branding assets that build distinctive and recognizable brands.</p>
+                </div>
+                <div class="bento-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bento-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+                    <h3>Creative Social Media Campaigns</h3>
+                    <p>Performance-focused content creation including social media visuals, advertising creatives, campaign concepts, and engaging digital experiences.</p>
+                </div>
+                <div class="bento-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bento-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                    <h3>Advanced Retouching & Visual Production</h3>
+                    <p>High-end photo manipulation, commercial retouching, sports artwork, cinematic compositions, color grading, and premium visual storytelling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. High-End Interactive Contact (Slide 6) -->
+    <section id="contact" class="contact-slide sec-padding">
+        <div class="container">
+            <div class="grid-2">
+                <div class="contact-meta-text" data-aos="fade-right">
+                    <h5 class="section-subtitle">Get In Touch</h5>
+                    <h2 class="section-title">Let’s engineer something iconic.</h2>
+                    <p>Have an upcoming campaign or a brand requiring complex visual restructuring? Fill out the dynamic briefing portal or contact me directly via network links.</p>
+                    <div class="direct-channels">
+                        <div class="channel-item"><i class="fa-solid fa-envelope"></i> <span>faresmoha580@gmail.com</span></div>
+                        <div class="channel-item"><i class="fa-solid fa-phone"></i> <span>+20 114 978 0582</span></div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="premium-form">
+                        <div class="form-row-2">
+                            <div class="p-input-group">
+                                <label>Your Name</label>
+                                <input type="text" required placeholder="fares momoud">
+                            </div>
+                            <div class="p-input-group">
+                                <label>Email Address</label>
+                                <input type="email" required placeholder="fares@example.com">
+                            </div>
+                        </div>
+                        <div class="p-input-group">
+                            <label>Project Scope</label>
+                            <select>
+                                <option>Complete Brand Identity Suite</option>
+                                <option>Social Media Campaign Design</option>
+                                <option>Industrial Packaging / Print</option>
+                                <option>Other Creative Inquiries</option>
+                            </select>
+                        </div>
+                        <div class="p-input-group">
+                            <label>Project Details</label>
+                            <textarea rows="5" required placeholder="Briefly describe your timeline and asset requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-premium w-100">Deploy Request <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Premium Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">FARES<span>.</span></div>
+                <p>Fares Mahmoud, Senior Graphic Designer specializing in social media design, branding, visual identity, creative campaigns, visual storytelling, and brand communication.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Fares Mohmoud. All Rights Reserved.</p>
+                <div class="premium-socials">
+                    <a href="https://www.facebook.com/share/1BDq2X6w24/?mibextid=wwXIfr"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/faaaaaaaares_?igsh=NHh0YWRpOGpla2xt&utm_source=qr"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/201149780582"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="main.js"></script>
+</body>
+</html>
